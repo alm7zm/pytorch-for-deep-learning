@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and trained models (GitHub rejects files over 100 MB)
+data/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Training logs (TensorBoard, Lightning, MLflow)
+runs/
+lightning_logs/
+mlruns/
+
+# Secrets (API keys)
+.env
+
+# Windows junk
+Thumbs.db
+desktop.ini

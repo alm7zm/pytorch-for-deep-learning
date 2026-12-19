@@ -1,0 +1,33 @@
+# Libraries for the whole course. Python 3.13, NVIDIA GPU. Tested together on 2026-12-19.
+# PyTorch, MLflow, Transformers, Optuna and Datasets are older on purpose: the course is
+# from 2025, and newer releases change or remove features it may use.
+
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+
+# Notebooks in VS Code (ipykernel 7 has connection problems in some editors)
+ipykernel==6.31.0
+ipywidgets==8.1.9
+
+# Everyday basics
+numpy==2.5.5
+scipy==1.18.1
+pandas==2.3.3
+scikit-learn==1.10.0
+matplotlib==3.11.2
+pillow==13.0.0
+
+# Course 2: tuning, text models, faster training
+optuna==4.9.0
+transformers==4.57.6
+datasets==4.8.5
+accelerate==1.16.0
+lightning==2.6.6
+
+# Course 3: image generation, experiment tracking, deployment
+diffusers==0.39.0
+mlflow==3.5.1
+onnx==1.24.0
+onnxruntime==1.32.0
+onnxscript==0.7.2

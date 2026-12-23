@@ -6,17 +6,21 @@ I'm currently learning PyTorch, and this repo records everything I do along the 
 
 ## Progress
 
-| Course | Status | Finished |
-|---|---|---|
-| 1. PyTorch: Fundamentals | 🟡 In progress | |
-| 2. PyTorch: Techniques and Ecosystem Tools | ⬜ Not started | |
-| 3. PyTorch: Advanced Architectures and Deployment | ⬜ Not started | |
+| Course | Status | Started | Finished | Days |
+|---|---|---|---|---|
+| 1. PyTorch: Fundamentals | ✅ Done | 2026-12-19 | 2026-12-23 | 5 |
+| 2. PyTorch: Techniques and Ecosystem Tools | 🟡 In progress | 2026-12-23 | | |
+| 3. PyTorch: Advanced Architectures and Deployment | ⬜ Not started | | | |
 
 ## Learning log
 
 One line per module, written when I finish it:
 
-- **C1M1** — *(e.g. built my first neural network: predicting delivery time from distance)*
+- **C1M1** (Dec 19–20) — built my first neural network: predicting delivery time from distance
+- **C1M2** (Dec 21) — first image classifier on MNIST, then EMNIST letters (graded)
+- **C1M3** (Dec 23) — data management: datasets, transforms and a robust data pipeline (graded)
+- **C1M4** (Dec 23) — CNNs: nature image classifier, model debugging, robust CNN (graded)
+- **C2M1** (started Dec 23) — *(hyperparameter optimization — in progress)*
 
 ## What's where
 
